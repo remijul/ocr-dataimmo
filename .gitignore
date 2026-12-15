@@ -6,6 +6,7 @@ data/
 
 # Paramètres locaux de VS Code (peuvent contenir un jeton Databricks)
 .vscode/
+env.yaml
 
 # Environnement Python (si tu en crées un)
 .venv/

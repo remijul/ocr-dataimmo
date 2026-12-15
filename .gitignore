@@ -1,0 +1,17 @@
+# Données : jamais sur GitHub (RGPD — le fichier DVF contient le nom des acquéreurs)
+supports_formateur/
+docs/
+data/
+*.csv
+
+# Paramètres locaux de VS Code (peuvent contenir un jeton Databricks)
+.vscode/
+
+# Environnement Python (si tu en crées un)
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
